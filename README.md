@@ -1,7 +1,7 @@
 # 👋 Hi, I’m Ayush Jain  
 
 🎓 Senior @ UIUC — CS + Philosophy  
-🔬 AI Safety Researcher | Systems Builder | Open-Source Contributor  
+🔬 SWE @ Stripe  
 🌐 [LinkedIn](https://www.linkedin.com/in/ayush-jain-uiuc) · [Email](mailto:jain18ayush@gmail.com)  
 
 ---
