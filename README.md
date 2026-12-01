@@ -1,7 +1,7 @@
 # 👋 Hi, I’m Ayush Jain  
 
+🔬 MTS @ Gutenberg.ai 
 🎓 CS + Philosophy at UIUC  
-🔬 SWE @ Stripe  
 🌐 [LinkedIn](https://www.linkedin.com/in/ayush-jain-uiuc) · [Email](mailto:jain18ayush@gmail.com)  
 
 ---
